@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta noame="viewport" content="width=device-width, initial-scale=1.0">
+    <title> jdeme si pro to</title>
+    <style>
+        p {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <p id="zbylo"></p>
+    <script>
+        
+        let cislo1 = Number(prompt("zadej mi svuj vek"));
+        let retired = 67 - cislo1; 
+        document.getElementById("zbylo").innerHTML 
+        = "praci zbyva:" + retired + "let"; 
+    </script>
+</body>
+</html>
